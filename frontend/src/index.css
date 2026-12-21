@@ -1,0 +1,16 @@
+@import "tailwindcss";
+
+@theme {
+  --color-brand-emerald: #10B981;
+  --color-brand-teal: #0D8A72;
+  --color-brand-pine: #0B6E5C;
+  --color-brand-navy: #0F172A;
+  --color-brand-bg: #F8FAFC;
+}
+
+body {
+  margin: 0;
+  font-family: system-ui, "Segoe UI", Roboto, sans-serif;
+  background: #F8FAFC;
+  color: #0F172A;
+}
